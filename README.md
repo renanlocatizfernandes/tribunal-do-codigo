@@ -45,4 +45,6 @@ node skills/tribunal/scripts/sentenca.mjs exemplos/sentenca.json /tmp/sentenca.h
 
 Feito por [Renan Locatiz Fernandes](https://github.com/renanlocatizfernandes), com ajuda de IA.
 
+Licença [MIT](LICENSE): pode usar, copiar e mudar.
+
 **In English:** a Claude Code plugin that puts your code on trial, in Portuguese, and turns the verdict into a shareable image.
