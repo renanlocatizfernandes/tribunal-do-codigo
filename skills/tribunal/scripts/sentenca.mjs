@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // Transforma a sentença (JSON) em uma página com a imagem pronta para baixar.
 // Sem dependências e sem internet.
-import { readFileSync, writeFileSync } from 'node:fs';
-import { pathToFileURL } from 'node:url';
+import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 export const VEREDITOS = ['ABSOLVIDO', 'ABSOLVIDO COM PUXÃO DE ORELHA', 'CONDENADO'];
 const LIMITES = { projeto: 40, crime: 70, atenuante: 90, pena: 110, frase: 110 };
@@ -128,7 +128,9 @@ button:focus-visible{outline:3px solid #ffb454;outline-offset:3px}
 `;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+// Compara os caminhos reais: no Mac, /var é um atalho para /private/var.
+const direto = () => { try { return realpathSync(process.argv[1]) === realpathSync(fileURLToPath(import.meta.url)); } catch { return false; } };
+if (direto()) {
   const [entrada, saida = 'sentenca.html'] = process.argv.slice(2);
   if (!entrada) { console.error('Uso: node sentenca.mjs sentenca.json [sentenca.html]'); process.exit(2); }
   try {
