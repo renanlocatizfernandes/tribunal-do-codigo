@@ -1,0 +1,7 @@
+{
+  "name": "tribunal-do-codigo",
+  "version": "0.1.0",
+  "description": "A IA julga o seu código: promotor, advogado de defesa, juiz e uma sentença para compartilhar.",
+  "author": { "name": "Renan Locatiz Fernandes", "url": "https://github.com/renanlocatizfernandes" },
+  "keywords": ["vibe-coding", "code-review", "portugues", "humor"]
+}

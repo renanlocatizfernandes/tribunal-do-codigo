@@ -1,0 +1,9 @@
+{
+  "projeto": "Lista de Tarefas 3000",
+  "veredito": "CONDENADO",
+  "crime": "Abandono de botão em via pública",
+  "provas": ["O botão Salvar não salva", "O erro some sem avisar ninguém", "A lista zera quando a página recarrega"],
+  "atenuante": "O README é bom de verdade",
+  "pena": "Ligar o botão Salvar antes do próximo café",
+  "frase": "Prometer salvar e não salvar também é uma forma de esquecer."
+}

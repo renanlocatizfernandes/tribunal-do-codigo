@@ -1,0 +1,8 @@
+{
+  "name": "renan-tribunal",
+  "description": "Tribunal do Código, de Renan Locatiz Fernandes",
+  "owner": { "name": "Renan Locatiz Fernandes" },
+  "plugins": [
+    { "name": "tribunal-do-codigo", "source": "./", "description": "A IA julga o seu código e entrega uma sentença para compartilhar." }
+  ]
+}
